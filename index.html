@@ -12,7 +12,7 @@
         
         :root {
             --neon-cyan: #00f7ff;
-            --neon-red: #c026d3;
+            --neon-purple: #c026d3;
         }
         
         * {
@@ -164,7 +164,7 @@
                 <a href="#impact" class="nav-link">IMPACT</a>
             </div>
             
-            <a href="https://github.com" target="_blank" 
+            <a href="https://github.com/Krish-W4U/Mule-Hunter" target="_blank" rel="noopener noreferrer"
                class="px-8 py-4 bg-transparent border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-black font-semibold rounded-3xl flex items-center gap-x-3 text-sm uppercase tracking-[1px]">
                 <i class="fa-brands fa-github"></i>
                 GITHUB
@@ -176,28 +176,33 @@
     <header class="hero-bg min-h-screen flex items-center relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
             <div class="space-y-8 scan-line">
-                <div class="inline-flex items-center px-6 py-3 bg-black/60 border border-cyan-400/30 rounded-3xl text-cyan-400 text-sm font-semibold tracking-widest">
+                <div class="inline-flex items-center px-6 py-3 bg-black/60 border border-amber-400/40 rounded-3xl text-amber-300 text-sm font-semibold tracking-widest">
                     <span class="relative flex h-3 w-3 mr-3">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-3 w-3 bg-cyan-400"></span>
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-amber-400"></span>
                     </span>
-                    LIVE • RBI MULEHUNTER.AI INSPIRED
+                    SYNTHETIC DATA DEMO • SAML-D (CC BY-NC-SA 4.0)
                 </div>
                 
                 <h1 class="title-font text-7xl md:text-8xl font-bold leading-none tracking-[-4px] neon-text">
                     MULE<br>HUNTER
                 </h1>
                 
-                <p class="text-4xl text-slate-300 font-light">AI that hunts money mules in real time.</p>
+                <p class="text-4xl text-slate-300 font-light">AI that ranks suspected money mules with clear reasons.</p>
                 
                 <p class="max-w-lg text-xl text-slate-400">
-                    Advanced behavioral analysis + graph intelligence to detect layered fraud accounts before the money disappears.
+                    Strictly past-only behavioral &amp; 2-hop flow features, LightGBM ranking, plain-English SHAP explanations, and NetworkX money maps — built on 9.5M synthetic transactions.
                 </p>
                 
-                <div class="flex items-center gap-x-6">
-                    <a href="#solution" class="px-10 py-6 bg-gradient-to-r from-cyan-400 to-purple-600 text-black font-semibold text-xl rounded-3xl flex items-center gap-x-4 hover:scale-105">
-                        SEE HOW IT WORKS
-                        <i class="fa-solid fa-arrow-right text-2xl"></i>
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="#impact" class="px-8 py-5 bg-gradient-to-r from-cyan-400 to-purple-600 text-black font-semibold text-lg rounded-3xl flex items-center gap-x-3 hover:scale-105">
+                        VIEW TEST RESULTS
+                        <i class="fa-solid fa-arrow-right text-xl"></i>
+                    </a>
+                    <a href="https://github.com/Krish-W4U/Mule-Hunter#deploy-online-demo-streamlit-community-cloud" target="_blank" rel="noopener noreferrer"
+                       class="px-8 py-5 border border-cyan-400/60 text-cyan-300 hover:bg-cyan-400/10 font-semibold text-lg rounded-3xl flex items-center gap-x-3">
+                        <i class="fa-solid fa-rocket"></i>
+                        STREAMLIT DEMO
                     </a>
                 </div>
                 
@@ -205,28 +210,28 @@
                     <div class="flex items-center gap-3">
                         <i class="fa-solid fa-shield-halved text-3xl text-cyan-400"></i>
                         <div>
-                            <div class="text-4xl font-bold text-cyan-400">20,000+</div>
-                            <div class="text-xs tracking-widest">MULE ACCOUNTS CAUGHT MONTHLY</div>
+                            <div class="text-4xl font-bold text-cyan-400">9.50M</div>
+                            <div class="text-xs tracking-widest">SYNTHETIC TX ANALYZED (0.1039% SUSPICIOUS)</div>
                         </div>
                     </div>
-                    <div class="text-slate-500">Built as a full-stack data science project</div>
+                    <div class="text-slate-400 max-w-xs">Risk scores (0–100) are ranking scores, not proof of crime. Human review required.</div>
                 </div>
             </div>
             
-            <!-- SMALLER DIGITAL DETECTION SCREEN -->
+            <!-- REAL TEST ALERT SAMPLE CARD -->
             <div class="hidden md:flex justify-center relative">
-                <div class="digital-screen glass-card rounded-3xl p-8 w-full max-w-xs border-cyan-400/30 shadow-2xl">
+                <div class="digital-screen glass-card rounded-3xl p-8 w-full max-w-sm border-cyan-400/30 shadow-2xl">
                     <div class="font-mono text-xs text-cyan-400 flex justify-between mb-4">
-                        <div>DETECTION ENGINE v2.4</div>
-                        <div class="text-red-400">HIGH RISK DETECTED</div>
+                        <div>TEST ALERT • 2023-08-22</div>
+                        <div class="text-rose-400">RANK #3</div>
                     </div>
                     
                     <div class="text-white">
-                        <div class="flex justify-between items-baseline">
-                            <div class="text-4xl font-mono font-bold">ACX-7843921</div>
+                        <div class="flex justify-between items-baseline gap-4">
+                            <div class="text-3xl font-mono font-bold">7683774623</div>
                             <div class="text-right">
-                                <div class="text-xs text-red-400 tracking-widest">MULE SCORE</div>
-                                <div class="text-5xl font-bold text-red-400">94%</div>
+                                <div class="text-xs text-rose-400 tracking-widest">RISK SCORE</div>
+                                <div class="text-5xl font-bold text-rose-400">100</div>
                             </div>
                         </div>
                     </div>
@@ -235,23 +240,24 @@
                     
                     <div class="grid grid-cols-3 gap-4 text-center">
                         <div>
-                            <div class="text-xs font-medium text-slate-400">VELOCITY</div>
-                            <div class="metric-number text-cyan-400 font-mono">187</div>
-                            <div class="text-xs text-slate-500">tx/h</div>
+                            <div class="text-xs font-medium text-slate-400">INFLOW</div>
+                            <div class="metric-number text-cyan-400 font-mono">37k</div>
+                            <div class="text-xs text-slate-500">local</div>
                         </div>
                         <div>
-                            <div class="text-xs font-medium text-slate-400">UNIQUE SENDERS</div>
-                            <div class="metric-number text-cyan-400 font-mono">42</div>
+                            <div class="text-xs font-medium text-slate-400">SENDERS</div>
+                            <div class="metric-number text-cyan-400 font-mono">3</div>
+                            <div class="text-xs text-slate-500">unique</div>
                         </div>
                         <div>
-                            <div class="text-xs font-medium text-slate-400">LAYERING</div>
-                            <div class="metric-number text-purple-400 font-medium">ACTIVE</div>
+                            <div class="text-xs font-medium text-slate-400">LABEL</div>
+                            <div class="text-lg font-bold text-purple-300 mt-2">SYNTHETIC</div>
+                            <div class="text-xs text-slate-500">post-hoc</div>
                         </div>
                     </div>
                     
-                    <!-- Dataset mention inside screen -->
-                    <div class="mt-6 text-[10px] text-cyan-400/70 font-mono text-center border-t border-cyan-400/20 pt-3">
-                        DATASET: Anti Money Laundering Transaction Data (SAML-D)
+                    <div class="mt-6 text-[11px] text-amber-300/80 font-mono text-center border-t border-cyan-400/20 pt-3">
+                        DATASET: SAML-D (Synthetic • CC BY-NC-SA 4.0)
                     </div>
                 </div>
             </div>
@@ -287,17 +293,17 @@
                 <div class="glass-card glow-card rounded-3xl p-10 text-center">
                     <i class="fa-solid fa-bolt text-6xl text-cyan-400 mb-8"></i>
                     <h3 class="text-3xl font-semibold mb-4">Behavioral Profiling</h3>
-                    <p class="text-slate-400">Transaction velocity, sudden spikes, dormant-to-active patterns</p>
+                    <p class="text-slate-400">62 strictly past-only clues: fan-in, fan-out, turnaround speed, bursts vs past history, channels</p>
                 </div>
                 <div class="glass-card glow-card rounded-3xl p-10 text-center">
                     <i class="fa-solid fa-diagram-project text-6xl text-purple-400 mb-8"></i>
                     <h3 class="text-3xl font-semibold mb-4">Graph Intelligence</h3>
-                    <p class="text-slate-400">Sender-receiver networks, centrality, layering detection</p>
+                    <p class="text-slate-400">2-hop upstream/downstream layering, reciprocal counterparties, and compact NetworkX money maps</p>
                 </div>
                 <div class="glass-card glow-card rounded-3xl p-10 text-center">
                     <i class="fa-solid fa-magnifying-glass text-6xl text-cyan-400 mb-8"></i>
-                    <h3 class="text-3xl font-semibold mb-4">Anomaly + Classification</h3>
-                    <p class="text-slate-400">Isolation Forest, Autoencoders, XGBoost, GNNs</p>
+                    <h3 class="text-3xl font-semibold mb-4">LightGBM + SHAP</h3>
+                    <p class="text-slate-400">Chronological ranking model with plain-English SHAP reasons, SQLite feedback, and PSI drift checks</p>
                 </div>
             </div>
         </div>
@@ -305,33 +311,37 @@
 
     <!-- ROADMAP -->
     <section id="roadmap" class="max-w-7xl mx-auto px-8 py-28">
-        <h2 class="section-header text-6xl font-bold title-font text-center mb-20">PROJECT ROADMAP</h2>
+        <h2 class="section-header text-6xl font-bold title-font text-center mb-20">PROJECT PHASES</h2>
         
-        <div class="space-y-20">
+        <div class="space-y-16">
             <div class="flex flex-col md:flex-row gap-12 items-start">
                 <div class="md:w-64 flex-shrink-0">
-                    <div class="text-cyan-400 font-mono text-sm tracking-[2px]">PHASE 01</div>
-                    <h3 class="text-4xl font-semibold">Preparation &amp; Data</h3>
+                    <div class="text-cyan-400 font-mono text-sm tracking-[2px]">PHASES 01–03</div>
+                    <h3 class="text-4xl font-semibold">Data &amp; Features</h3>
                 </div>
                 <div class="flex-1 text-slate-400 text-lg">
-                    Anti Money Laundering Transaction Data (SAML-D) from Kaggle • EDA • Feature engineering (19+ mule patterns)
+                    Chunked CSV → zstd Parquet (9.5M rows, 85.5% smaller) • Whole-day 70/15/15 time split • Simple rule baseline • 62 strictly past-only features tested against future leakage
                 </div>
             </div>
             
             <div class="flex flex-col md:flex-row gap-12 items-start">
                 <div class="md:w-64 flex-shrink-0">
-                    <div class="text-cyan-400 font-mono text-sm tracking-[2px]">PHASE 02</div>
-                    <h3 class="text-4xl font-semibold">Modeling</h3>
+                    <div class="text-cyan-400 font-mono text-sm tracking-[2px]">PHASES 04–06</div>
+                    <h3 class="text-4xl font-semibold">Model, Eval &amp; SHAP</h3>
                 </div>
-                <div class="flex-1 text-slate-400 text-lg">Isolation Forest + XGBoost/LightGBM + Graph Neural Networks</div>
+                <div class="flex-1 text-slate-400 text-lg">
+                    LightGBM ranking tuned on validation • Untouched TEST evaluation across PR-AUC, Recall@K, FA/catch, and all 17 typologies • Held-out Scatter-Gather check • Plain-English SHAP reasons
+                </div>
             </div>
             
             <div class="flex flex-col md:flex-row gap-12 items-start">
                 <div class="md:w-64 flex-shrink-0">
-                    <div class="text-cyan-400 font-mono text-sm tracking-[2px]">PHASE 03</div>
-                    <h3 class="text-4xl font-semibold">Final Touches</h3>
+                    <div class="text-cyan-400 font-mono text-sm tracking-[2px]">PHASES 07–09</div>
+                    <h3 class="text-4xl font-semibold">App &amp; Monitoring</h3>
                 </div>
-                <div class="flex-1 text-slate-400 text-lg">SHAP explanations • Streamlit dashboard • Money-flow visualizations • GitHub ready</div>
+                <div class="flex-1 text-slate-400 text-lg">
+                    4-view Streamlit dashboard (Alert List, Account Page, NetworkX Money Map, Results) • SQLite analyst feedback • 28-day delayed-label monthly retraining • PSI drift checks • 1.04 MB demo bundle
+                </div>
             </div>
         </div>
     </section>
@@ -340,38 +350,44 @@
     <section id="tech" class="bg-[#0a0a1f] py-28">
         <div class="max-w-7xl mx-auto px-8">
             <h2 class="section-header text-6xl font-bold title-font text-center mb-20">TECH STACK</h2>
-            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6">
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Python</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Pandas • NumPy</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Scikit-learn</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">XGBoost / LightGBM</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">NetworkX • GNN</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">PyTorch Geometric</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Isolation Forest</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Autoencoders</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">SHAP Explainability</div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6">
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Python 3.12</div>
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Pandas • Parquet</div>
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">LightGBM</div>
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">SHAP</div>
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">NetworkX</div>
                 <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Streamlit</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Matplotlib • Seaborn</div>
-                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">SAML-D Dataset (Kaggle)</div>
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">SQLite</div>
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Scikit-learn</div>
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">Matplotlib</div>
+                <div class="glass-card rounded-3xl py-8 text-center font-semibold text-lg">pytest</div>
             </div>
         </div>
     </section>
 
     <!-- IMPACT -->
     <section id="impact" class="max-w-7xl mx-auto px-8 py-28">
-        <h2 class="section-header text-6xl font-bold title-font text-center mb-20">REAL IMPACT</h2>
+        <h2 class="section-header text-6xl font-bold title-font text-center mb-6">TEST SET RESULTS</h2>
+        <p class="text-center text-slate-400 max-w-2xl mx-auto mb-16">
+            Measured on the untouched future test split (<code>2023-07-07 → 2023-08-23</code>, 1.21M account-days).
+            We <b>never</b> report accuracy because flagging nothing looks ~99.8% accurate.
+            <b>Note: SAML-D is synthetic</b> — real banks will see much lower scores.
+        </p>
         <div class="grid md:grid-cols-3 gap-8">
             <div class="glass-card rounded-3xl p-12 text-center">
-                <div class="text-7xl font-bold text-cyan-400">94.7%</div>
-                <p class="mt-6 text-2xl">Detection Accuracy</p>
+                <div class="text-7xl font-bold text-cyan-400">0.876</div>
+                <p class="mt-6 text-2xl">TEST PR-AUC</p>
+                <p class="mt-2 text-sm text-slate-400">vs 0.009 combined rule baseline</p>
             </div>
             <div class="glass-card rounded-3xl p-12 text-center">
-                <div class="text-7xl font-bold text-cyan-400">68%</div>
-                <p class="mt-6 text-2xl">Fraud Layering Reduction</p>
+                <div class="text-7xl font-bold text-cyan-400">90.3%</div>
+                <p class="mt-6 text-2xl">Daily Recall@100</p>
+                <p class="mt-2 text-sm text-slate-400">0.79 false alarms per true catch</p>
             </div>
             <div class="glass-card rounded-3xl p-12 text-center">
-                <div class="text-7xl font-bold text-cyan-400">&lt;1s</div>
-                <p class="mt-6 text-2xl">Real-time Inference</p>
+                <div class="text-7xl font-bold text-cyan-400">0.18</div>
+                <p class="mt-6 text-2xl">FA / Catch @ Top 50</p>
+                <p class="mt-2 text-sm text-slate-400">70.5% daily recall (vs 26.91 rule)</p>
             </div>
         </div>
     </section>
@@ -380,17 +396,17 @@
     <footer class="bg-black border-t border-cyan-500/10 py-12">
         <div class="max-w-7xl mx-auto px-8 text-center">
             <p class="text-2xl font-bold title-font neon-text">MULE HUNTER</p>
-            <p class="text-slate-500 mt-2">AI-Powered Mule Account Detection • RBI Inspired Project</p>
-            <div class="flex justify-center gap-8 mt-10 text-3xl">
-                <a href="#" class="hover:text-cyan-400"><i class="fa-brands fa-github"></i></a>
-                <a href="#" class="hover:text-cyan-400"><i class="fa-brands fa-linkedin"></i></a>
+            <p class="text-slate-400 mt-2">AI-Powered Mule Account Detection • Synthetic Data Portfolio Project (SAML-D, CC BY-NC-SA 4.0)</p>
+            <p class="text-slate-500 text-sm mt-2">Never upload real customer data. A human investigator must always make the final decision.</p>
+            <div class="flex justify-center gap-8 mt-8 text-3xl">
+                <a href="https://github.com/Krish-W4U/Mule-Hunter" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400"><i class="fa-brands fa-github"></i></a>
             </div>
-            <p class="text-xs text-slate-600 mt-12">© 2026 • Completely free portfolio website • Built with pure HTML + Tailwind</p>
+            <p class="text-xs text-slate-600 mt-8">© 2026 • Portfolio website • Built with HTML + Tailwind • Powered by Python, LightGBM, SHAP &amp; Streamlit</p>
         </div>
     </footer>
 
     <script>
-        console.log('%c✅ MULE HUNTER updated with smaller digital detection screen + moving scan lines + SAML-D dataset!', 'color:#00f7ff; font-family:monospace; font-size:15px');
+        console.log('%c✅ MULE HUNTER landing page updated with real SAML-D TEST metrics & synthetic-data notice.', 'color:#00f7ff; font-family:monospace; font-size:14px');
     </script>
 </body>
 </html>

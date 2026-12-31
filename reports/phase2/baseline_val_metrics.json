@@ -1,0 +1,107 @@
+{
+  "split_evaluated": "val",
+  "test_set_status": "LOCKED (untouched until final evaluation in Phase 5)",
+  "date_range": "2023-05-20 -> 2023-07-06",
+  "binary_rule": {
+    "description": "in_amount > 0 AND out_amount > 0 AND passthrough_ratio >= 0.50 AND (unique_senders >= 2 OR unique_receivers >= 2)",
+    "metrics": {
+      "flagged_account_days": 8005,
+      "flag_rate_pct": 0.6453,
+      "true_catches": 60,
+      "false_alarms": 7945,
+      "missed_positives": 2544,
+      "recall": 0.023,
+      "precision": 0.0075,
+      "false_alarms_per_true_catch": 132.42
+    }
+  },
+  "flow_only_score": {
+    "description": "0-100 score: 35% fan-in + 25% fan-out + 40% same-day pass-through",
+    "metrics": {
+      "num_days": 48,
+      "account_days": 1240419,
+      "positive_account_days": 2604,
+      "positive_rate_pct": 0.2099,
+      "random_baseline_pr_auc": 0.002099,
+      "pr_auc": 0.00363,
+      "pr_auc_lift_vs_random": 1.73,
+      "at_k": {
+        "top_50": {
+          "k": 50,
+          "total_alerts": 2400,
+          "true_catches": 32,
+          "false_alarms": 2368,
+          "mean_daily_recall": 0.012,
+          "pooled_recall": 0.0123,
+          "precision": 0.0133,
+          "false_alarms_per_true_catch": 74.0
+        },
+        "top_100": {
+          "k": 100,
+          "total_alerts": 4800,
+          "true_catches": 52,
+          "false_alarms": 4748,
+          "mean_daily_recall": 0.0203,
+          "pooled_recall": 0.02,
+          "precision": 0.0108,
+          "false_alarms_per_true_catch": 91.31
+        },
+        "top_500": {
+          "k": 500,
+          "total_alerts": 24000,
+          "true_catches": 166,
+          "false_alarms": 23834,
+          "mean_daily_recall": 0.0641,
+          "pooled_recall": 0.0637,
+          "precision": 0.0069,
+          "false_alarms_per_true_catch": 143.58
+        }
+      }
+    }
+  },
+  "combined_rule_score": {
+    "description": "0-100 score: 25% fan-in + 20% fan-out + 30% pass-through + 25% cash/cross-border/FX channels",
+    "metrics": {
+      "num_days": 48,
+      "account_days": 1240419,
+      "positive_account_days": 2604,
+      "positive_rate_pct": 0.2099,
+      "random_baseline_pr_auc": 0.002099,
+      "pr_auc": 0.008283,
+      "pr_auc_lift_vs_random": 3.95,
+      "at_k": {
+        "top_50": {
+          "k": 50,
+          "total_alerts": 2400,
+          "true_catches": 78,
+          "false_alarms": 2322,
+          "mean_daily_recall": 0.0303,
+          "pooled_recall": 0.03,
+          "precision": 0.0325,
+          "false_alarms_per_true_catch": 29.77
+        },
+        "top_100": {
+          "k": 100,
+          "total_alerts": 4800,
+          "true_catches": 103,
+          "false_alarms": 4697,
+          "mean_daily_recall": 0.0396,
+          "pooled_recall": 0.0396,
+          "precision": 0.0215,
+          "false_alarms_per_true_catch": 45.6
+        },
+        "top_500": {
+          "k": 500,
+          "total_alerts": 24000,
+          "true_catches": 266,
+          "false_alarms": 23734,
+          "mean_daily_recall": 0.103,
+          "pooled_recall": 0.1022,
+          "precision": 0.0111,
+          "false_alarms_per_true_catch": 89.23
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 29.9
+}

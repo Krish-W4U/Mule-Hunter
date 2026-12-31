@@ -1,0 +1,62 @@
+{
+  "split_boundaries": {
+    "train_start": "2022-10-07",
+    "train_end": "2023-05-19",
+    "val_start": "2023-05-20",
+    "val_end": "2023-07-06",
+    "test_start": "2023-07-07",
+    "test_end": "2023-08-23",
+    "train_days": 225,
+    "val_days": 48,
+    "test_days": 48,
+    "total_days": 321,
+    "origin_date": "2022-10-07"
+  },
+  "splits": {
+    "train": {
+      "rows": 6690227,
+      "row_share_pct": 70.39,
+      "days": 225,
+      "day_share_pct": 70.09,
+      "suspicious_tx": 6796,
+      "suspicious_tx_share_pct": 68.83,
+      "tx_suspicious_rate_pct": 0.1016,
+      "account_days": 5726357,
+      "positive_account_days": 12498,
+      "account_day_positive_rate_pct": 0.2183,
+      "mean_positive_accounts_per_day": 55.55,
+      "min_positive_accounts_per_day": 15,
+      "max_positive_accounts_per_day": 99
+    },
+    "val": {
+      "rows": 1429816,
+      "row_share_pct": 15.04,
+      "days": 48,
+      "day_share_pct": 14.95,
+      "suspicious_tx": 1436,
+      "suspicious_tx_share_pct": 14.54,
+      "tx_suspicious_rate_pct": 0.1004,
+      "account_days": 1240419,
+      "positive_account_days": 2604,
+      "account_day_positive_rate_pct": 0.2099,
+      "mean_positive_accounts_per_day": 54.25,
+      "min_positive_accounts_per_day": 27,
+      "max_positive_accounts_per_day": 88
+    },
+    "test": {
+      "rows": 1384809,
+      "row_share_pct": 14.57,
+      "days": 48,
+      "day_share_pct": 14.95,
+      "suspicious_tx": 1641,
+      "suspicious_tx_share_pct": 16.62,
+      "tx_suspicious_rate_pct": 0.1185,
+      "account_days": 1208323,
+      "positive_account_days": 2992,
+      "account_day_positive_rate_pct": 0.2476,
+      "mean_positive_accounts_per_day": 62.33,
+      "min_positive_accounts_per_day": 13,
+      "max_positive_accounts_per_day": 102
+    }
+  }
+}

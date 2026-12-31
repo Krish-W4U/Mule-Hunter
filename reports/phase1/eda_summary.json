@@ -1,0 +1,950 @@
+{
+  "rows": 9504852,
+  "columns": [
+    "timestamp",
+    "Sender_account",
+    "Receiver_account",
+    "Amount",
+    "Payment_currency",
+    "Received_currency",
+    "Sender_bank_location",
+    "Receiver_bank_location",
+    "Payment_type",
+    "Is_laundering",
+    "Laundering_type"
+  ],
+  "ram_usage_mb_with_categories": 353.52,
+  "missing_values_total": 0,
+  "exact_duplicate_rows": 0,
+  "self_transfer_rows": 0,
+  "date_min": "2022-10-07 10:35:19",
+  "date_max": "2023-08-23 10:57:12",
+  "num_active_days": 321,
+  "daily_tx_min": 8400,
+  "daily_tx_median": 29491.0,
+  "daily_tx_max": 36645,
+  "daily_susp_min": 7,
+  "daily_susp_median": 30.0,
+  "daily_susp_max": 59,
+  "class_balance": {
+    "normal_count": 9494979,
+    "suspicious_count": 9873,
+    "suspicious_rate_pct": 0.1039,
+    "imbalance_ratio_normal_per_suspicious": 961.7
+  },
+  "accounts": {
+    "unique_senders": 292715,
+    "unique_receivers": 652266,
+    "unique_total": 855460,
+    "both_sender_and_receiver": 89521
+  },
+  "account_day_alert_unit": {
+    "total_account_days": 8175099,
+    "positive_account_days": 18094,
+    "positive_rate_pct": 0.2213,
+    "avg_active_accounts_per_day": 25467.6,
+    "median_positive_accounts_per_day": 56.0,
+    "mean_positive_accounts_per_day": 56.37,
+    "min_positive_accounts_per_day": 13,
+    "max_positive_accounts_per_day": 102,
+    "days_with_zero_positives": 0
+  },
+  "amount_all": {
+    "min": 3.73,
+    "p01": 69.04,
+    "p25": 2143.69,
+    "median": 6113.72,
+    "p75": 10458.46,
+    "p95": 22039.51,
+    "p99": 45021.55,
+    "p999": 343102.08,
+    "max": 12618498.4,
+    "mean": 8762.97,
+    "std": 25614.95
+  },
+  "amount_normal": {
+    "min": 3.73,
+    "p01": 69.1,
+    "p25": 2142.93,
+    "median": 6114.63,
+    "p75": 10458.95,
+    "p95": 22031.33,
+    "p99": 44938.16,
+    "p999": 340596.35,
+    "max": 999962.19,
+    "mean": 8729.88,
+    "std": 21750.03
+  },
+  "amount_suspicious": {
+    "min": 15.82,
+    "p01": 47.99,
+    "p25": 2723.79,
+    "median": 5322.79,
+    "p75": 9789.67,
+    "p95": 39698.43,
+    "p99": 419540.08,
+    "p999": 6862953.49,
+    "max": 12618498.4,
+    "mean": 40587.67,
+    "std": 419181.13
+  },
+  "cross_border": {
+    "count": 934348,
+    "share_pct": 9.83,
+    "suspicious_rate_pct": 0.3259,
+    "domestic_suspicious_rate_pct": 0.0797
+  },
+  "currency_mismatch": {
+    "count": 1085862,
+    "share_pct": 11.424,
+    "suspicious_rate_pct": 0.3368,
+    "same_currency_suspicious_rate_pct": 0.0738
+  },
+  "num_typologies_total": 28,
+  "num_normal_typologies": 11,
+  "num_suspicious_typologies": 17,
+  "all_typologies_label_pure": true,
+  "typologies": [
+    {
+      "Laundering_type": "Structuring",
+      "count": 1870,
+      "share_pct": 0.0197,
+      "suspicious": 1870,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Cash_Withdrawal",
+      "count": 1334,
+      "share_pct": 0.014,
+      "suspicious": 1334,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Deposit-Send",
+      "count": 945,
+      "share_pct": 0.0099,
+      "suspicious": 945,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Smurfing",
+      "count": 932,
+      "share_pct": 0.0098,
+      "suspicious": 932,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Layered_Fan_In",
+      "count": 656,
+      "share_pct": 0.0069,
+      "suspicious": 656,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Layered_Fan_Out",
+      "count": 529,
+      "share_pct": 0.0056,
+      "suspicious": 529,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Stacked Bipartite",
+      "count": 506,
+      "share_pct": 0.0053,
+      "suspicious": 506,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Behavioural_Change_1",
+      "count": 394,
+      "share_pct": 0.0041,
+      "suspicious": 394,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Bipartite",
+      "count": 383,
+      "share_pct": 0.004,
+      "suspicious": 383,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Cycle",
+      "count": 382,
+      "share_pct": 0.004,
+      "suspicious": 382,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Fan_In",
+      "count": 364,
+      "share_pct": 0.0038,
+      "suspicious": 364,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Gather-Scatter",
+      "count": 354,
+      "share_pct": 0.0037,
+      "suspicious": 354,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Behavioural_Change_2",
+      "count": 345,
+      "share_pct": 0.0036,
+      "suspicious": 345,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Scatter-Gather",
+      "count": 338,
+      "share_pct": 0.0036,
+      "suspicious": 338,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Single_large",
+      "count": 250,
+      "share_pct": 0.0026,
+      "suspicious": 250,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Fan_Out",
+      "count": 237,
+      "share_pct": 0.0025,
+      "suspicious": 237,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Over-Invoicing",
+      "count": 54,
+      "share_pct": 0.0006,
+      "suspicious": 54,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Small_Fan_Out",
+      "count": 3477717,
+      "share_pct": 36.5889,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Fan_Out",
+      "count": 2302220,
+      "share_pct": 24.2215,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Fan_In",
+      "count": 2104285,
+      "share_pct": 22.1391,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Group",
+      "count": 528351,
+      "share_pct": 5.5588,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Cash_Withdrawal",
+      "count": 305031,
+      "share_pct": 3.2092,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Cash_Deposits",
+      "count": 223801,
+      "share_pct": 2.3546,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Periodical",
+      "count": 210526,
+      "share_pct": 2.2149,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Plus_Mutual",
+      "count": 155041,
+      "share_pct": 1.6312,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Mutual",
+      "count": 125335,
+      "share_pct": 1.3186,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_Foward",
+      "count": 42031,
+      "share_pct": 0.4422,
+      "suspicious": 0,
+      "is_pure": true
+    },
+    {
+      "Laundering_type": "Normal_single_large",
+      "count": 20641,
+      "share_pct": 0.2172,
+      "suspicious": 0,
+      "is_pure": true
+    }
+  ],
+  "payment_types": [
+    {
+      "Payment_type": "Credit card",
+      "count": 2012909,
+      "share_pct": 21.178,
+      "suspicious": 1136,
+      "suspicious_rate_pct": 0.0564
+    },
+    {
+      "Payment_type": "Debit card",
+      "count": 2012103,
+      "share_pct": 21.169,
+      "suspicious": 1124,
+      "suspicious_rate_pct": 0.0559
+    },
+    {
+      "Payment_type": "Cheque",
+      "count": 2011419,
+      "share_pct": 21.162,
+      "suspicious": 1087,
+      "suspicious_rate_pct": 0.054
+    },
+    {
+      "Payment_type": "ACH",
+      "count": 2008807,
+      "share_pct": 21.135,
+      "suspicious": 1159,
+      "suspicious_rate_pct": 0.0577
+    },
+    {
+      "Payment_type": "Cross-border",
+      "count": 933931,
+      "share_pct": 9.826,
+      "suspicious": 2628,
+      "suspicious_rate_pct": 0.2814
+    },
+    {
+      "Payment_type": "Cash Withdrawal",
+      "count": 300477,
+      "share_pct": 3.161,
+      "suspicious": 1334,
+      "suspicious_rate_pct": 0.444
+    },
+    {
+      "Payment_type": "Cash Deposit",
+      "count": 225206,
+      "share_pct": 2.369,
+      "suspicious": 1405,
+      "suspicious_rate_pct": 0.6239
+    }
+  ],
+  "payment_currencies": [
+    {
+      "Payment_currency": "UK pounds",
+      "count": 9099293,
+      "share_pct": 95.733,
+      "suspicious": 8830,
+      "suspicious_rate_pct": 0.097
+    },
+    {
+      "Payment_currency": "Euro",
+      "count": 117164,
+      "share_pct": 1.233,
+      "suspicious": 260,
+      "suspicious_rate_pct": 0.2219
+    },
+    {
+      "Payment_currency": "Turkish lira",
+      "count": 27996,
+      "share_pct": 0.295,
+      "suspicious": 73,
+      "suspicious_rate_pct": 0.2608
+    },
+    {
+      "Payment_currency": "Swiss franc",
+      "count": 27492,
+      "share_pct": 0.289,
+      "suspicious": 82,
+      "suspicious_rate_pct": 0.2983
+    },
+    {
+      "Payment_currency": "Dirham",
+      "count": 27263,
+      "share_pct": 0.287,
+      "suspicious": 89,
+      "suspicious_rate_pct": 0.3264
+    },
+    {
+      "Payment_currency": "Pakistani rupee",
+      "count": 27196,
+      "share_pct": 0.286,
+      "suspicious": 62,
+      "suspicious_rate_pct": 0.228
+    },
+    {
+      "Payment_currency": "Naira",
+      "count": 27143,
+      "share_pct": 0.286,
+      "suspicious": 62,
+      "suspicious_rate_pct": 0.2284
+    },
+    {
+      "Payment_currency": "US dollar",
+      "count": 26061,
+      "share_pct": 0.274,
+      "suspicious": 60,
+      "suspicious_rate_pct": 0.2302
+    },
+    {
+      "Payment_currency": "Yen",
+      "count": 25562,
+      "share_pct": 0.269,
+      "suspicious": 65,
+      "suspicious_rate_pct": 0.2543
+    },
+    {
+      "Payment_currency": "Moroccan dirham",
+      "count": 25395,
+      "share_pct": 0.267,
+      "suspicious": 90,
+      "suspicious_rate_pct": 0.3544
+    },
+    {
+      "Payment_currency": "Mexican Peso",
+      "count": 24852,
+      "share_pct": 0.261,
+      "suspicious": 68,
+      "suspicious_rate_pct": 0.2736
+    },
+    {
+      "Payment_currency": "Albanian lek",
+      "count": 24778,
+      "share_pct": 0.261,
+      "suspicious": 64,
+      "suspicious_rate_pct": 0.2583
+    },
+    {
+      "Payment_currency": "Indian rupee",
+      "count": 24657,
+      "share_pct": 0.259,
+      "suspicious": 68,
+      "suspicious_rate_pct": 0.2758
+    }
+  ],
+  "received_currencies": [
+    {
+      "Received_currency": "UK pounds",
+      "count": 8783655,
+      "share_pct": 92.412,
+      "suspicious": 6919,
+      "suspicious_rate_pct": 0.0788
+    },
+    {
+      "Received_currency": "Euro",
+      "count": 231911,
+      "share_pct": 2.44,
+      "suspicious": 716,
+      "suspicious_rate_pct": 0.3087
+    },
+    {
+      "Received_currency": "Pakistani rupee",
+      "count": 45993,
+      "share_pct": 0.484,
+      "suspicious": 204,
+      "suspicious_rate_pct": 0.4435
+    },
+    {
+      "Received_currency": "Yen",
+      "count": 45814,
+      "share_pct": 0.482,
+      "suspicious": 118,
+      "suspicious_rate_pct": 0.2576
+    },
+    {
+      "Received_currency": "Moroccan dirham",
+      "count": 45748,
+      "share_pct": 0.481,
+      "suspicious": 285,
+      "suspicious_rate_pct": 0.623
+    },
+    {
+      "Received_currency": "Albanian lek",
+      "count": 45736,
+      "share_pct": 0.481,
+      "suspicious": 262,
+      "suspicious_rate_pct": 0.5729
+    },
+    {
+      "Received_currency": "Mexican Peso",
+      "count": 45255,
+      "share_pct": 0.476,
+      "suspicious": 235,
+      "suspicious_rate_pct": 0.5193
+    },
+    {
+      "Received_currency": "Naira",
+      "count": 45046,
+      "share_pct": 0.474,
+      "suspicious": 288,
+      "suspicious_rate_pct": 0.6393
+    },
+    {
+      "Received_currency": "Indian rupee",
+      "count": 43757,
+      "share_pct": 0.46,
+      "suspicious": 172,
+      "suspicious_rate_pct": 0.3931
+    },
+    {
+      "Received_currency": "US dollar",
+      "count": 43664,
+      "share_pct": 0.459,
+      "suspicious": 118,
+      "suspicious_rate_pct": 0.2702
+    },
+    {
+      "Received_currency": "Swiss franc",
+      "count": 42931,
+      "share_pct": 0.452,
+      "suspicious": 113,
+      "suspicious_rate_pct": 0.2632
+    },
+    {
+      "Received_currency": "Dirham",
+      "count": 42797,
+      "share_pct": 0.45,
+      "suspicious": 225,
+      "suspicious_rate_pct": 0.5257
+    },
+    {
+      "Received_currency": "Turkish lira",
+      "count": 42545,
+      "share_pct": 0.448,
+      "suspicious": 218,
+      "suspicious_rate_pct": 0.5124
+    }
+  ],
+  "sender_bank_locations": [
+    {
+      "Sender_bank_location": "UK",
+      "count": 9183088,
+      "share_pct": 96.615,
+      "suspicious": 9253,
+      "suspicious_rate_pct": 0.1008
+    },
+    {
+      "Sender_bank_location": "Turkey",
+      "count": 20902,
+      "share_pct": 0.22,
+      "suspicious": 27,
+      "suspicious_rate_pct": 0.1292
+    },
+    {
+      "Sender_bank_location": "Switzerland",
+      "count": 20503,
+      "share_pct": 0.216,
+      "suspicious": 41,
+      "suspicious_rate_pct": 0.2
+    },
+    {
+      "Sender_bank_location": "Pakistan",
+      "count": 20346,
+      "share_pct": 0.214,
+      "suspicious": 25,
+      "suspicious_rate_pct": 0.1229
+    },
+    {
+      "Sender_bank_location": "UAE",
+      "count": 20081,
+      "share_pct": 0.211,
+      "suspicious": 34,
+      "suspicious_rate_pct": 0.1693
+    },
+    {
+      "Sender_bank_location": "Nigeria",
+      "count": 20027,
+      "share_pct": 0.211,
+      "suspicious": 25,
+      "suspicious_rate_pct": 0.1248
+    },
+    {
+      "Sender_bank_location": "Spain",
+      "count": 19391,
+      "share_pct": 0.204,
+      "suspicious": 27,
+      "suspicious_rate_pct": 0.1392
+    },
+    {
+      "Sender_bank_location": "Germany",
+      "count": 19259,
+      "share_pct": 0.203,
+      "suspicious": 43,
+      "suspicious_rate_pct": 0.2233
+    },
+    {
+      "Sender_bank_location": "USA",
+      "count": 19027,
+      "share_pct": 0.2,
+      "suspicious": 36,
+      "suspicious_rate_pct": 0.1892
+    },
+    {
+      "Sender_bank_location": "Italy",
+      "count": 18895,
+      "share_pct": 0.199,
+      "suspicious": 45,
+      "suspicious_rate_pct": 0.2382
+    },
+    {
+      "Sender_bank_location": "France",
+      "count": 18702,
+      "share_pct": 0.197,
+      "suspicious": 31,
+      "suspicious_rate_pct": 0.1658
+    },
+    {
+      "Sender_bank_location": "Japan",
+      "count": 18468,
+      "share_pct": 0.194,
+      "suspicious": 38,
+      "suspicious_rate_pct": 0.2058
+    },
+    {
+      "Sender_bank_location": "Morocco",
+      "count": 18437,
+      "share_pct": 0.194,
+      "suspicious": 55,
+      "suspicious_rate_pct": 0.2983
+    },
+    {
+      "Sender_bank_location": "Austria",
+      "count": 18050,
+      "share_pct": 0.19,
+      "suspicious": 38,
+      "suspicious_rate_pct": 0.2105
+    },
+    {
+      "Sender_bank_location": "Mexico",
+      "count": 17662,
+      "share_pct": 0.186,
+      "suspicious": 44,
+      "suspicious_rate_pct": 0.2491
+    },
+    {
+      "Sender_bank_location": "Albania",
+      "count": 17648,
+      "share_pct": 0.186,
+      "suspicious": 28,
+      "suspicious_rate_pct": 0.1587
+    },
+    {
+      "Sender_bank_location": "India",
+      "count": 17596,
+      "share_pct": 0.185,
+      "suspicious": 42,
+      "suspicious_rate_pct": 0.2387
+    },
+    {
+      "Sender_bank_location": "Netherlands",
+      "count": 16770,
+      "share_pct": 0.176,
+      "suspicious": 41,
+      "suspicious_rate_pct": 0.2445
+    }
+  ],
+  "receiver_bank_locations": [
+    {
+      "Receiver_bank_location": "UK",
+      "count": 8864634,
+      "share_pct": 93.264,
+      "suspicious": 7308,
+      "suspicious_rate_pct": 0.0824
+    },
+    {
+      "Receiver_bank_location": "Pakistan",
+      "count": 38980,
+      "share_pct": 0.41,
+      "suspicious": 169,
+      "suspicious_rate_pct": 0.4336
+    },
+    {
+      "Receiver_bank_location": "Austria",
+      "count": 38844,
+      "share_pct": 0.409,
+      "suspicious": 154,
+      "suspicious_rate_pct": 0.3965
+    },
+    {
+      "Receiver_bank_location": "Albania",
+      "count": 38783,
+      "share_pct": 0.408,
+      "suspicious": 235,
+      "suspicious_rate_pct": 0.6059
+    },
+    {
+      "Receiver_bank_location": "Japan",
+      "count": 38729,
+      "share_pct": 0.407,
+      "suspicious": 83,
+      "suspicious_rate_pct": 0.2143
+    },
+    {
+      "Receiver_bank_location": "Morocco",
+      "count": 38704,
+      "share_pct": 0.407,
+      "suspicious": 253,
+      "suspicious_rate_pct": 0.6537
+    },
+    {
+      "Receiver_bank_location": "Germany",
+      "count": 38540,
+      "share_pct": 0.405,
+      "suspicious": 102,
+      "suspicious_rate_pct": 0.2647
+    },
+    {
+      "Receiver_bank_location": "France",
+      "count": 38512,
+      "share_pct": 0.405,
+      "suspicious": 82,
+      "suspicious_rate_pct": 0.2129
+    },
+    {
+      "Receiver_bank_location": "Mexico",
+      "count": 38385,
+      "share_pct": 0.404,
+      "suspicious": 197,
+      "suspicious_rate_pct": 0.5132
+    },
+    {
+      "Receiver_bank_location": "Nigeria",
+      "count": 38272,
+      "share_pct": 0.403,
+      "suspicious": 251,
+      "suspicious_rate_pct": 0.6558
+    },
+    {
+      "Receiver_bank_location": "Netherlands",
+      "count": 37314,
+      "share_pct": 0.393,
+      "suspicious": 148,
+      "suspicious_rate_pct": 0.3966
+    },
+    {
+      "Receiver_bank_location": "Spain",
+      "count": 37288,
+      "share_pct": 0.392,
+      "suspicious": 87,
+      "suspicious_rate_pct": 0.2333
+    },
+    {
+      "Receiver_bank_location": "India",
+      "count": 36936,
+      "share_pct": 0.389,
+      "suspicious": 137,
+      "suspicious_rate_pct": 0.3709
+    },
+    {
+      "Receiver_bank_location": "USA",
+      "count": 36850,
+      "share_pct": 0.388,
+      "suspicious": 87,
+      "suspicious_rate_pct": 0.2361
+    },
+    {
+      "Receiver_bank_location": "Italy",
+      "count": 36517,
+      "share_pct": 0.384,
+      "suspicious": 131,
+      "suspicious_rate_pct": 0.3587
+    },
+    {
+      "Receiver_bank_location": "Switzerland",
+      "count": 36081,
+      "share_pct": 0.38,
+      "suspicious": 77,
+      "suspicious_rate_pct": 0.2134
+    },
+    {
+      "Receiver_bank_location": "UAE",
+      "count": 35897,
+      "share_pct": 0.378,
+      "suspicious": 195,
+      "suspicious_rate_pct": 0.5432
+    },
+    {
+      "Receiver_bank_location": "Turkey",
+      "count": 35586,
+      "share_pct": 0.374,
+      "suspicious": 177,
+      "suspicious_rate_pct": 0.4974
+    }
+  ],
+  "hourly_summary": [
+    {
+      "hour": 0,
+      "count": 121548,
+      "suspicious": 136,
+      "suspicious_rate_pct": 0.1119
+    },
+    {
+      "hour": 1,
+      "count": 121964,
+      "suspicious": 122,
+      "suspicious_rate_pct": 0.1
+    },
+    {
+      "hour": 2,
+      "count": 121627,
+      "suspicious": 138,
+      "suspicious_rate_pct": 0.1135
+    },
+    {
+      "hour": 3,
+      "count": 121282,
+      "suspicious": 138,
+      "suspicious_rate_pct": 0.1138
+    },
+    {
+      "hour": 4,
+      "count": 121568,
+      "suspicious": 126,
+      "suspicious_rate_pct": 0.1036
+    },
+    {
+      "hour": 5,
+      "count": 122114,
+      "suspicious": 140,
+      "suspicious_rate_pct": 0.1146
+    },
+    {
+      "hour": 6,
+      "count": 121484,
+      "suspicious": 146,
+      "suspicious_rate_pct": 0.1202
+    },
+    {
+      "hour": 7,
+      "count": 142497,
+      "suspicious": 222,
+      "suspicious_rate_pct": 0.1558
+    },
+    {
+      "hour": 8,
+      "count": 538992,
+      "suspicious": 632,
+      "suspicious_rate_pct": 0.1173
+    },
+    {
+      "hour": 9,
+      "count": 539044,
+      "suspicious": 527,
+      "suspicious_rate_pct": 0.0978
+    },
+    {
+      "hour": 10,
+      "count": 539942,
+      "suspicious": 589,
+      "suspicious_rate_pct": 0.1091
+    },
+    {
+      "hour": 11,
+      "count": 539901,
+      "suspicious": 599,
+      "suspicious_rate_pct": 0.1109
+    },
+    {
+      "hour": 12,
+      "count": 538855,
+      "suspicious": 577,
+      "suspicious_rate_pct": 0.1071
+    },
+    {
+      "hour": 13,
+      "count": 540796,
+      "suspicious": 601,
+      "suspicious_rate_pct": 0.1111
+    },
+    {
+      "hour": 14,
+      "count": 540282,
+      "suspicious": 566,
+      "suspicious_rate_pct": 0.1048
+    },
+    {
+      "hour": 15,
+      "count": 539480,
+      "suspicious": 516,
+      "suspicious_rate_pct": 0.0956
+    },
+    {
+      "hour": 16,
+      "count": 539647,
+      "suspicious": 556,
+      "suspicious_rate_pct": 0.103
+    },
+    {
+      "hour": 17,
+      "count": 539364,
+      "suspicious": 579,
+      "suspicious_rate_pct": 0.1073
+    },
+    {
+      "hour": 18,
+      "count": 519658,
+      "suspicious": 494,
+      "suspicious_rate_pct": 0.0951
+    },
+    {
+      "hour": 19,
+      "count": 519059,
+      "suspicious": 497,
+      "suspicious_rate_pct": 0.0958
+    },
+    {
+      "hour": 20,
+      "count": 518346,
+      "suspicious": 456,
+      "suspicious_rate_pct": 0.088
+    },
+    {
+      "hour": 21,
+      "count": 518362,
+      "suspicious": 516,
+      "suspicious_rate_pct": 0.0995
+    },
+    {
+      "hour": 22,
+      "count": 519870,
+      "suspicious": 501,
+      "suspicious_rate_pct": 0.0964
+    },
+    {
+      "hour": 23,
+      "count": 519170,
+      "suspicious": 499,
+      "suspicious_rate_pct": 0.0961
+    }
+  ],
+  "plots_saved": [
+    "daily_volume_and_suspicious.png",
+    "amount_distribution_log10.png",
+    "suspicious_typologies.png",
+    "normal_typologies.png"
+  ]
+}
