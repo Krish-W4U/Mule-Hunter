@@ -1,0 +1,214 @@
+{
+  "top_k_per_day": 100,
+  "total_alerts_saved": 4800,
+  "true_catches_in_alerts": 2680,
+  "false_alarms_in_alerts": 2120,
+  "alerts_parquet_mb": 0.83,
+  "edges_rows": 10290,
+  "edges_parquet_mb": 0.21,
+  "shap_base_value": -11.18261,
+  "shap_max_additivity_error": 3e-06,
+  "top_global_shap_features": [
+    {
+      "feature": "cash_tx_ratio_1d",
+      "mean_abs_shap": 1.6988
+    },
+    {
+      "feature": "new_receivers_1d",
+      "mean_abs_shap": 1.1361
+    },
+    {
+      "feature": "new_receiver_ratio_1d",
+      "mean_abs_shap": 1.0335
+    },
+    {
+      "feature": "past_out_tx_cum",
+      "mean_abs_shap": 0.939
+    },
+    {
+      "feature": "past_in_tx_cum",
+      "mean_abs_shap": 0.8082
+    },
+    {
+      "feature": "active_days_30d",
+      "mean_abs_shap": 0.7937
+    },
+    {
+      "feature": "new_senders_1d",
+      "mean_abs_shap": 0.7728
+    },
+    {
+      "feature": "new_sender_ratio_1d",
+      "mean_abs_shap": 0.6803
+    },
+    {
+      "feature": "amt_vs_past_max_ratio",
+      "mean_abs_shap": 0.5606
+    },
+    {
+      "feature": "min_tx_amt_1d",
+      "mean_abs_shap": 0.5269
+    },
+    {
+      "feature": "sum_unique_receivers_7d",
+      "mean_abs_shap": 0.428
+    },
+    {
+      "feature": "max_tx_amt_1d",
+      "mean_abs_shap": 0.3845
+    },
+    {
+      "feature": "reciprocal_counterparties_7d",
+      "mean_abs_shap": 0.3549
+    },
+    {
+      "feature": "days_since_prev_active",
+      "mean_abs_shap": 0.3541
+    },
+    {
+      "feature": "upstream_relay_senders_1d",
+      "mean_abs_shap": 0.3522
+    },
+    {
+      "feature": "downstream_max_out_deg_7d",
+      "mean_abs_shap": 0.3515
+    },
+    {
+      "feature": "cash_deposit_tx_1d",
+      "mean_abs_shap": 0.3017
+    },
+    {
+      "feature": "min_tx_gap_sec_1d",
+      "mean_abs_shap": 0.2444
+    }
+  ],
+  "sample_explanations": [
+    {
+      "date": "2023-07-16",
+      "account": 4349270455,
+      "rank_in_day": 1,
+      "risk_score": 100.0,
+      "true_label_synthetic": 1,
+      "typology_posthoc": "Cash_Withdrawal",
+      "top_reasons_up": [
+        {
+          "feature": "cash_tx_ratio_1d",
+          "value": 1.0,
+          "shap": 7.8841,
+          "reason": "Cash made up 100% of today's transfers (pushes risk up)"
+        },
+        {
+          "feature": "cross_border_ratio_1d",
+          "value": 1.0,
+          "shap": 2.8396,
+          "reason": "100% of today's transfers were cross-border (pushes risk up)"
+        },
+        {
+          "feature": "past_out_tx_cum",
+          "value": 21.0,
+          "shap": 2.3726,
+          "reason": "Had 21 earlier outgoing transfers before today (pushes risk up)"
+        }
+      ],
+      "top_reasons_down": [
+        {
+          "feature": "new_senders_1d",
+          "value": 0.0,
+          "shap": -0.2601,
+          "reason": "0 brand-new senders seen for the first time today (lowers risk)"
+        },
+        {
+          "feature": "new_sender_ratio_1d",
+          "value": 0.0,
+          "shap": -0.1264,
+          "reason": "0% of today's senders were brand new (lowers risk)"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-11",
+      "account": 5233277886,
+      "rank_in_day": 1,
+      "risk_score": 100.0,
+      "true_label_synthetic": 1,
+      "typology_posthoc": "Cash_Withdrawal",
+      "top_reasons_up": [
+        {
+          "feature": "cash_tx_ratio_1d",
+          "value": 1.0,
+          "shap": 7.9569,
+          "reason": "Cash made up 100% of today's transfers (pushes risk up)"
+        },
+        {
+          "feature": "cross_border_ratio_1d",
+          "value": 1.0,
+          "shap": 3.2112,
+          "reason": "100% of today's transfers were cross-border (pushes risk up)"
+        },
+        {
+          "feature": "downstream_max_out_deg_7d",
+          "value": 6.0,
+          "shap": 1.9012,
+          "reason": "Busiest receiver had 6 recent outgoing connections (pushes risk up)"
+        }
+      ],
+      "top_reasons_down": [
+        {
+          "feature": "min_tx_amt_1d",
+          "value": 218.55,
+          "shap": -0.1403,
+          "reason": "Smallest transfer today was 218.55 (lowers risk)"
+        },
+        {
+          "feature": "upstream_relay_senders_1d",
+          "value": 0.0,
+          "shap": -0.0961,
+          "reason": "Paid by 0 senders that also forwarded money recently (lowers risk)"
+        }
+      ]
+    },
+    {
+      "date": "2023-08-01",
+      "account": 3111101078,
+      "rank_in_day": 13,
+      "risk_score": 96.94,
+      "true_label_synthetic": 0,
+      "typology_posthoc": "Normal (no suspicious tx)",
+      "top_reasons_up": [
+        {
+          "feature": "new_receivers_1d",
+          "value": 1.0,
+          "shap": 3.6704,
+          "reason": "1 brand-new receivers seen for the first time today (pushes risk up)"
+        },
+        {
+          "feature": "new_receiver_ratio_1d",
+          "value": 1.0,
+          "shap": 2.4995,
+          "reason": "100% of today's receivers were brand new (pushes risk up)"
+        },
+        {
+          "feature": "active_days_30d",
+          "value": 3.0,
+          "shap": 1.8435,
+          "reason": "Active on 3 of the last 30 days (pushes risk up)"
+        }
+      ],
+      "top_reasons_down": [
+        {
+          "feature": "cash_tx_ratio_1d",
+          "value": 0.0,
+          "shap": -0.5072,
+          "reason": "Cash made up 0% of today's transfers (lowers risk)"
+        },
+        {
+          "feature": "downstream_max_out_deg_7d",
+          "value": 0.0,
+          "shap": -0.1581,
+          "reason": "Busiest receiver had 0 recent outgoing connections (lowers risk)"
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 36.54
+}

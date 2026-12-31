@@ -1,0 +1,13 @@
+{
+  "train_start": "2022-10-07",
+  "train_end": "2023-05-19",
+  "val_start": "2023-05-20",
+  "val_end": "2023-07-06",
+  "test_start": "2023-07-07",
+  "test_end": "2023-08-23",
+  "train_days": 225,
+  "val_days": 48,
+  "test_days": 48,
+  "total_days": 321,
+  "origin_date": "2022-10-07"
+}

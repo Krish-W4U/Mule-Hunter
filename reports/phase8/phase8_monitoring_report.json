@@ -1,0 +1,229 @@
+{
+  "drift_checks": {
+    "reference_period": "2022-10-07 -> 2023-05-19",
+    "comparison_period": "2023-07-07 -> 2023-08-23",
+    "thresholds": {
+      "stable": "< 0.10",
+      "moderate_shift": "0.10 - 0.25",
+      "major_drift": ">= 0.25"
+    },
+    "score_drift_val_vs_test": {
+      "psi": 0.01488,
+      "status": "stable",
+      "val_mean_score": 0.1784,
+      "test_mean_score": 0.1912,
+      "val_p99_score": 0.2539,
+      "test_p99_score": 0.2198
+    },
+    "feature_drift": [
+      {
+        "feature": "past_in_tx_cum",
+        "psi": 1.02407,
+        "status": "major_drift",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 22.929,
+        "test_mean": 61.483
+      },
+      {
+        "feature": "past_out_tx_cum",
+        "psi": 0.41988,
+        "status": "major_drift",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 52.63,
+        "test_mean": 138.586
+      },
+      {
+        "feature": "amt_vs_past_max_ratio",
+        "psi": 0.16627,
+        "status": "moderate_shift",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 22.907,
+        "test_mean": 15.342
+      },
+      {
+        "feature": "new_senders_1d",
+        "psi": 0.07594,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 0.13,
+        "test_mean": 0.059
+      },
+      {
+        "feature": "days_since_prev_active",
+        "psi": 0.01664,
+        "status": "stable",
+        "train_nan_pct": 12.56,
+        "test_nan_pct": 5.53,
+        "train_mean": 12.854,
+        "test_mean": 16.696
+      },
+      {
+        "feature": "active_days_30d",
+        "psi": 0.0062,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 7.871,
+        "test_mean": 8.335
+      },
+      {
+        "feature": "sum_unique_senders_7d",
+        "psi": 0.00232,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 1.172,
+        "test_mean": 1.203
+      },
+      {
+        "feature": "sum_unique_receivers_7d",
+        "psi": 0.0013,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 2.546,
+        "test_mean": 2.528
+      },
+      {
+        "feature": "downstream_senders_count_1d",
+        "psi": 0.00104,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 0.113,
+        "test_mean": 0.122
+      },
+      {
+        "feature": "min_tx_amt_1d",
+        "psi": 0.00059,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 7030.878,
+        "test_mean": 6812.101
+      },
+      {
+        "feature": "cash_tx_ratio_1d",
+        "psi": 8e-05,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 0.107,
+        "test_mean": 0.104
+      },
+      {
+        "feature": "tx_burst_ratio_vs_7d",
+        "psi": 8e-05,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 1.581,
+        "test_mean": 1.542
+      },
+      {
+        "feature": "fx_mismatch_ratio_1d",
+        "psi": 1e-05,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 0.082,
+        "test_mean": 0.083
+      },
+      {
+        "feature": "new_receivers_1d",
+        "psi": 0.0,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 0.13,
+        "test_mean": 0.059
+      },
+      {
+        "feature": "cash_deposit_tx_1d",
+        "psi": 0.0,
+        "status": "stable",
+        "train_nan_pct": 0.0,
+        "test_nan_pct": 0.0,
+        "train_mean": 0.056,
+        "test_mean": 0.054
+      }
+    ]
+  },
+  "monthly_retraining": {
+    "label_delay_days": 28,
+    "rounds": [
+      {
+        "window_label": "Month 1 (May-Jun)",
+        "cutoff_date": "2023-05-19",
+        "latest_known_label_date": "2023-04-21",
+        "eval_start_date": "2023-05-20",
+        "eval_end_date": "2023-06-18",
+        "train_rows_matured": 5009077,
+        "train_positives_matured": 11014,
+        "eval_account_days": 772291,
+        "eval_positives": 1627,
+        "frozen": {
+          "pr_auc": 0.869508,
+          "recall_at_100": 0.9051,
+          "fa_per_catch_at_100": 1.06
+        },
+        "monthly_retrained": {
+          "pr_auc": 0.869508,
+          "recall_at_100": 0.9051,
+          "fa_per_catch_at_100": 1.06
+        }
+      },
+      {
+        "window_label": "Month 2 (Jun-Jul)",
+        "cutoff_date": "2023-06-18",
+        "latest_known_label_date": "2023-05-21",
+        "eval_start_date": "2023-06-19",
+        "eval_end_date": "2023-07-18",
+        "train_rows_matured": 5775394,
+        "train_positives_matured": 12565,
+        "eval_account_days": 774140,
+        "eval_positives": 1771,
+        "frozen": {
+          "pr_auc": 0.870191,
+          "recall_at_100": 0.9015,
+          "fa_per_catch_at_100": 0.88
+        },
+        "monthly_retrained": {
+          "pr_auc": 0.882009,
+          "recall_at_100": 0.9156,
+          "fa_per_catch_at_100": 0.85
+        }
+      },
+      {
+        "window_label": "Month 3 (Jul-Aug)",
+        "cutoff_date": "2023-07-18",
+        "latest_known_label_date": "2023-06-20",
+        "eval_start_date": "2023-07-19",
+        "eval_end_date": "2023-08-23",
+        "train_rows_matured": 6552379,
+        "train_positives_matured": 14264,
+        "eval_account_days": 902311,
+        "eval_positives": 2198,
+        "frozen": {
+          "pr_auc": 0.848182,
+          "recall_at_100": 0.8759,
+          "fa_per_catch_at_100": 0.89
+        },
+        "monthly_retrained": {
+          "pr_auc": 0.878123,
+          "recall_at_100": 0.9032,
+          "fa_per_catch_at_100": 0.83
+        }
+      }
+    ]
+  },
+  "plots_saved": [
+    "drift_psi_top_features.png",
+    "monthly_retraining_comparison.png"
+  ],
+  "elapsed_seconds": 430.69
+}

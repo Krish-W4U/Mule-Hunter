@@ -1,0 +1,33 @@
+# Data files (large & CC BY-NC-SA 4.0 — do not commit raw dataset)
+data/*.csv
+data/*.zip
+data/*.parquet
+data/*.db
+data/*.sqlite
+data/processed/
+
+# Model artifacts
+models/*.txt
+models/*.pkl
+models/*.joblib
+models/*.json
+!models/.gitkeep
+
+# Local SQLite feedback store
+*.db
+*.sqlite3
+
+# Python & tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.env
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,26 @@
+{
+  "csv_path": "/home/antigravity/Krish-W4U/Mule-Hunter/data/SAML-D.csv",
+  "parquet_path": "/home/antigravity/Krish-W4U/Mule-Hunter/data/processed/saml_d.parquet",
+  "compression": "zstd",
+  "chunk_size": 500000,
+  "total_rows": 9504852,
+  "total_suspicious": 9873,
+  "suspicious_rate_pct": 0.1039,
+  "min_timestamp": "2022-10-07 10:35:19",
+  "max_timestamp": "2023-08-23 10:57:12",
+  "is_monotonic_time": true,
+  "out_of_order_transitions": 0,
+  "csv_size_mb": 950.02,
+  "parquet_size_mb": 137.84,
+  "size_reduction_pct": 85.49,
+  "elapsed_seconds": 68.37,
+  "data_quality_issues": {
+    "missing_values": 0,
+    "bad_timestamps": 0,
+    "non_digit_accounts": 0,
+    "leading_zero_accounts": 0,
+    "negative_amounts": 0,
+    "invalid_labels": 0,
+    "self_transfers": 0
+  }
+}
